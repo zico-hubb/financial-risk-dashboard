@@ -1,0 +1,16 @@
+# Ignore the virtual environment folder
+venv/
+env/
+
+# Ignore Python compiled files (junk)
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+
+# Ignore Streamlit cache
+.streamlit/
+
+# Ignore PDF reports you generated locally
+*.pdf
